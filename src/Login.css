@@ -1,0 +1,224 @@
+/* ---------- Campus360 Login (Centered + Responsive) ---------- */
+
+.login-page {
+  background-size:cover;  
+  min-height: 100vh;
+  background: linear-gradient(135deg, #090909, #0f0f10, #121212);
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* Centered container */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1100px;
+  min-height: 70vh;
+  background: rgba(18, 18, 18, 0.9);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 80px rgba(0, 255, 100, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* Left (form card) */
+.login-card {
+  flex: 1;
+  max-width: 400px;
+  padding: 48px 38px;
+  background: rgba(12, 12, 12, 0.95);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #16a34a;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #161616;
+  color: #fff;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.login-input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 6px #16a34a55;
+}
+
+/* Buttons */
+.login-btn {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.25s ease;
+}
+
+.login-btn.primary {
+  background: #16a34a;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(22, 163, 74, 0.25);
+}
+.login-btn.primary:hover {
+  transform: translateY(-2px);
+  background: #17b84f;
+  box-shadow: 0 8px 25px rgba(22, 163, 74, 0.35);
+}
+
+.login-btn.secondary {
+  background: transparent;
+  color: #16a34a;
+  border: 1px solid #16a34a;
+}
+.login-btn.secondary:hover {
+  background: rgba(22, 163, 74, 0.12);
+}
+
+/* Divider */
+.divider {
+  position: relative;
+  text-align: center;
+  color: #666;
+  margin: 16px 0;
+}
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 1px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+}
+.divider span {
+  position: relative;
+  background: #0f0f0f;
+  padding: 0 10px;
+}
+
+/* Google button */
+.login-btn.google {
+  background: #fff;
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.google-icon {
+  width: 18px;
+  height: 18px;
+}
+.login-btn.google:hover {
+  background: #f3f3f3;
+}
+
+/* Message text */
+.login-msg {
+  color: #f87171;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Right side (hero/info) */
+.login-side {
+  flex: 1.2;
+  position: relative;
+  height: 100%;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(145deg, rgba(18, 60, 18, 0.4), rgba(10, 20, 10, 0.8));
+  color: #ddd;
+  overflow: hidden;
+}
+
+/* Image overlay with blur */
+.login-side::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  filter: blur(8px);
+  z-index: 0;
+}
+
+.login-side h2 {
+  position: relative;
+  font-size: 1.9rem;
+  color: #16a34a;
+  margin-bottom: 12px;
+  z-index: 1;
+}
+.login-side p {
+  position: relative;
+  color: #bbb;
+  line-height: 1.6;
+  max-width: 380px;
+  z-index: 1;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+    max-width: 500px;
+  }
+  .login-side {
+    display: none;
+  }
+  .login-card {
+    border-right: none;
+    width: 100%;
+    max-width: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .login-card {
+    padding: 32px 22px;
+  }
+  .login-title {
+    font-size: 1.6rem;
+  }
+  .login-input {
+    font-size: 14px;
+  }
+}
